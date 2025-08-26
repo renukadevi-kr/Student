@@ -1,0 +1,34 @@
+body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kWN5P3r3uEjiktJ58tGL4m5_XiQ6piptpg&shttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kWN5P3r3uEjiktJ58tGL4m5_XiQ6piptpg&s");
+    height: 100vh;
+    width: 100vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .div5{
+    
+      background-color: white;
+      height: 300px;
+      width: 500px;
+      margin-top: 200px;
+      margin-left: 550px;
+      border: solid;
+      border-color: rgb(180, 136, 136);
+    
+  }
+  .h1,.h2,.h3,.h4
+  {
+    border-radius: 10px;
+  }
+  .h1{
+    margin-left: 20px;
+  }
+  .h3{
+    margin-left: 19px;
+  }
+  .h4{
+    margin-left: 10px;
+  }
+  .h2{
+    margin-left: 5px;
+  }

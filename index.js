@@ -1,0 +1,24 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+
+import reportWebVitals from './reportWebVitals';
+// import About from './Home/About';
+// import Configuration from './Configuration/Configuration';
+// import WelcomeCard from '../project/src/Welcome';
+// import  EventRegistrationForm from'.src/EventRegistrationForm';
+import RegistrationForm from '../project/src/RegistrationForm/Registration';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <React.StrictMode>
+  
+      < RegistrationForm/>   
+     {/* <About/>  */}
+  </React.StrictMode>
+);
+
+// If you want to start measuring performance in your app, pass a function
+// to log results (for example: reportWebVitals(console.log))
+// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
+reportWebVitals();

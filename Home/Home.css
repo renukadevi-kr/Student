@@ -1,0 +1,37 @@
+.bgd
+{
+    background-image: url("https://img.freepik.com/free-vector/flat-design-employee-savings-plan-illustration_23-2150921908.jpg?ga=GA1.1.439685402.1725034094&semt=ais_hybrid");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 825px;
+    width: 1700px;
+}
+.h1
+{
+    padding-top:-100px ;
+}
+
+#gg{
+display:flex;
+position: relative;
+top: -15px;
+
+}
+#i1{
+    margin-left: 700px;
+    margin-right: 100px;
+}
+#i2{
+    margin-right: 100px;
+}
+a:hover{
+    color: blue;
+}
+#ni{
+    margin: left 100px;
+}
+.fee
+{
+    background-color: rgb(218, 179, 112);
+}

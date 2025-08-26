@@ -1,0 +1,24 @@
+body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kWN5P3r3uEjiktJ58tGL4m5_XiQ6piptpg&shttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kWN5P3r3uEjiktJ58tGL4m5_XiQ6piptpg&s");
+    height: 100vh;
+    width: 100vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .div1
+  {
+    background-color: white;
+    height: 300px;
+    width: 500px;
+    margin-top: 100px;
+    margin-left: 650px;
+    border: solid;
+    border-color: rgb(180, 136, 136);
+  }
+  .login{
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    position: relative;
+  }
